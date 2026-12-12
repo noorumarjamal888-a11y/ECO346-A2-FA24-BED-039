@@ -10,8 +10,7 @@ World ranks of India (out of 137): **I1 = 103, I2 = 98, I3 = 107**
 
 ![Figure 1](figures/fig1_slopegraph.svg)
 
-**Written answer:**
-(yahan apne words mein ~120 words likho)
+
 
 ## Question 2: How the indicators move together
 
@@ -20,8 +19,6 @@ Least correlated indicator: **lfp_female** (women's labor force participation)
 ![Figure 2a](figures/fig2a_heatmap.svg)
 ![Figure 2b](figures/fig2b_profiles.svg)
 
-**Written answer:**
-(yahan apne words mein ~120 words likho)
 
 ## Question 3: One country, four views
 
@@ -30,8 +27,7 @@ Average annual growth of GDP per capita, 1950–2022: **2.86**
 
 ![Figure 3](figures/fig3_four_views.svg)
 
-**Written answer:**
-(yahan apne words mein ~150 words likho)
+
 
 ## Question 4: Your countries among the world's trajectories
 
